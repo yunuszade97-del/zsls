@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>After the Fall — Gotham Gazette</title>
+<meta name="description" content="A dark, post-invasion continuation site styled as the last edition of the Gotham Gazette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Pirata+One&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ══ NAV ══ -->
+  <nav class="nav" data-screen-label="Navigation">
+    <div class="nav__brand" data-scroll-to="sec-hero" role="button" tabindex="0">
+      <span class="nav__glyph">&Omega;</span>
+      <span class="nav__brand-text" data-i18n="en">AFTER&nbsp;THE&nbsp;FALL</span>
+      <span class="nav__brand-text" data-i18n="ru">ПОСЛЕ&nbsp;ПАДЕНИЯ</span>
+    </div>
+    <div class="nav__links">
+      <button class="nav__link" data-scroll-to="sec-gazette">
+        <span data-i18n="en">FRONT&nbsp;PAGE</span><span data-i18n="ru">ПЕРВАЯ&nbsp;ПОЛОСА</span>
+      </button>
+      <button class="nav__link" data-scroll-to="sec-chronicle">
+        <span data-i18n="en">CHRONICLE</span><span data-i18n="ru">ХРОНИКА</span>
+      </button>
+      <button class="nav__link" data-scroll-to="sec-dossiers">
+        <span data-i18n="en">DOSSIERS</span><span data-i18n="ru">ДОСЬЕ</span>
+      </button>
+      <button class="nav__link" data-scroll-to="sec-intercepts">
+        <span data-i18n="en">INTERCEPTS</span><span data-i18n="ru">ПЕРЕХВАТЫ</span>
+      </button>
+    </div>
+    <button class="nav__lang-btn" data-lang-btn>RU</button>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section id="sec-hero" class="hero" data-screen-label="Hero">
+    <div class="hero__glyph-bg" aria-hidden="true">&Omega;</div>
+    <div class="hero__vignette" aria-hidden="true"></div>
+    <div class="hero__embers" aria-hidden="true">
+      <span class="hero__ember hero__ember--1"></span>
+      <span class="hero__ember hero__ember--2"></span>
+      <span class="hero__ember hero__ember--3"></span>
+      <span class="hero__ember hero__ember--4"></span>
+      <span class="hero__ember hero__ember--5"></span>
+      <span class="hero__ember hero__ember--6"></span>
+      <span class="hero__ember hero__ember--7"></span>
+    </div>
+    <div class="hero__letterbox hero__letterbox--top" aria-hidden="true"></div>
+    <div class="hero__letterbox hero__letterbox--bottom" aria-hidden="true"></div>
+    <div class="hero__content">
+      <div class="hero__eyebrow" data-i18n="en">RECOVERED&nbsp;RECORD&nbsp;&mdash;&nbsp;YEAR&nbsp;ONE&nbsp;AFTER&nbsp;THE&nbsp;FALL</div>
+      <div class="hero__eyebrow" data-i18n="ru">НАЙДЕННАЯ&nbsp;ЗАПИСЬ&nbsp;&mdash;&nbsp;ГОД&nbsp;ПЕРВЫЙ&nbsp;ПОСЛЕ&nbsp;ПАДЕНИЯ</div>
+      <h1 class="hero__title" data-i18n="en">The Age<br>of Horrors</h1>
+      <h1 class="hero__title" data-i18n="ru">Эпоха<br>кошмаров</h1>
+      <p class="hero__subtitle" data-i18n="en">Metropolis is ash. The League is broken.<br>The sky belongs to him now.</p>
+      <p class="hero__subtitle" data-i18n="ru">Метрополис &mdash; пепел. Лига разбита.<br>Небо теперь принадлежит ему.</p>
+      <button class="hero__cta" data-scroll-to="sec-gazette">
+        <span data-i18n="en">READ&nbsp;THE&nbsp;LAST&nbsp;EDITION&nbsp;&darr;</span>
+        <span data-i18n="ru">ЧИТАТЬ&nbsp;ПОСЛЕДНИЙ&nbsp;ВЫПУСК&nbsp;&darr;</span>
+      </button>
+    </div>
+    <div class="hero__scroll-hint">SCROLL</div>
+  </section>
+
+  <!-- ══ GAZETTE ══ -->
+  <section id="sec-gazette" class="gazette" data-screen-label="Gotham Gazette front page">
+    <div class="gazette__inner">
+      <div class="gazette__masthead-row">
+        <span>VOL.&nbsp;CXXXVII&nbsp;&middot;&nbsp;No.&nbsp;214</span>
+        <span class="gazette__final" data-i18n="en">FINAL&nbsp;EDITION</span>
+        <span class="gazette__final" data-i18n="ru">ПОСЛЕДНИЙ&nbsp;ВЫПУСК</span>
+        <span>ONE&nbsp;SHIELD</span>
+      </div>
+
+      <div class="gazette__title-block">
+        <div class="gazette__logo">The Gotham Gazette</div>
+        <div class="gazette__tagline" data-i18n="en">GOTHAM&rsquo;S&nbsp;OLDEST&nbsp;DAILY&nbsp;&mdash;&nbsp;SINCE&nbsp;1889&nbsp;&mdash;&nbsp;PRINTED&nbsp;UNDERGROUND</div>
+        <div class="gazette__tagline" data-i18n="ru">СТАРЕЙШАЯ&nbsp;ГАЗЕТА&nbsp;ГОТЭМА&nbsp;&mdash;&nbsp;С&nbsp;1889&nbsp;&mdash;&nbsp;ПЕЧАТАЕТСЯ&nbsp;В&nbsp;ПОДПОЛЬЕ</div>
+      </div>
+
+      <h2 class="gazette__headline" data-i18n="en">Metropolis Is Gone</h2>
+      <h2 class="gazette__headline" data-i18n="ru">Метрополиса больше нет</h2>
+      <p class="gazette__deck" data-i18n="en">The Man of Tomorrow razes the city he swore to protect; survivors flee west as the sky burns green-black</p>
+      <p class="gazette__deck" data-i18n="ru">Человек Завтрашнего Дня стирает с лица земли город, который клялся защищать; выжившие бегут на запад под зелёно-чёрным небом</p>
+
+      <div class="gazette__grid">
+
+        <!-- Main column: photo + lead story -->
+        <div class="gazette__col gazette__col--main">
+          <div class="gazette__photo">
+            <span class="gazette__photo-badge">PHOTO&nbsp;PARTIALLY&nbsp;RECOVERED</span>
+            <img class="gazette__photo-img" src="assets/darkseid-throne.webp" alt="" aria-hidden="true">
+          </div>
+
+          <p class="gazette__caption" data-i18n="en">The Lord of Apokolips over the ruins of Metropolis. The last frame from the Planet&rsquo;s rooftop camera.</p>
+          <p class="gazette__caption" data-i18n="ru">Повелитель Апоколипса над руинами Метрополиса. Последний кадр с камеры на крыше «Плэнет».</p>
+
+          <div data-i18n="en">
+            <p class="gazette__p"><span class="gazette__dropcap">A</span>t 6:14 in the morning the sirens stopped &mdash; not because the danger had passed, but because no one was left to sound them. Witnesses describe a single figure descending through the smoke, cape torn, eyes burning. He did not speak. He has not spoken since her death.</p>
+            <p class="gazette__p">Sources within what remains of the Department of Defense confirm that the being once celebrated as the world&rsquo;s savior now answers to a voice from beyond the stars &mdash; a whisper survivors call <em>the Equation</em>.</p>
+            <p class="gazette__p">&ldquo;He was grieving,&rdquo; said one former League associate, speaking on condition of anonymity. &ldquo;And something out there was listening.&rdquo;</p>
+          </div>
+          <div data-i18n="ru">
+            <p class="gazette__p"><span class="gazette__dropcap">В</span>&nbsp;6:14 утра сирены смолкли &mdash; не потому, что опасность миновала, а потому, что включать их было уже некому. Очевидцы описывают одинокую фигуру, спускающуюся сквозь дым: разорванный плащ, горящие глаза. Он не сказал ни слова. Он молчит с самой её смерти.</p>
+            <p class="gazette__p">Источники в остатках Министерства обороны подтверждают: существо, которое мир называл своим спасителем, теперь подчиняется голосу из-за звёзд &mdash; шёпоту, который выжившие зовут <em>Уравнением</em>.</p>
+            <p class="gazette__p">&laquo;Он горевал, &mdash; сказал бывший соратник Лиги на условиях анонимности. &mdash; А там, наверху, кто-то слушал&raquo;.</p>
+          </div>
+        </div>
+
+        <!-- Aside column: Wayne transcript -->
+        <div class="gazette__col gazette__col--aside">
+          <div data-i18n="en">
+            <h3 class="gazette__h3">Wayne: &ldquo;Do not look at the sky&rdquo;</h3>
+            <p class="gazette__kicker">RESISTANCE&nbsp;FREQUENCY&nbsp;&mdash;&nbsp;TRANSCRIPT</p>
+            <p class="gazette__p2">In a message relayed through underground frequencies, the Gotham vigilante turned commander warned civilians to shelter below ground and stay off open streets after dark.</p>
+            <p class="gazette__pullquote">&ldquo;The lights in the clouds are not stars. They are carriers. Cover your ears. Guard your mind. Hold on to what you love &mdash; it is the one thing the Equation cannot solve.&rdquo;</p>
+            <p class="gazette__p2">The message ends with coordinates this paper has agreed not to print.</p>
+          </div>
+          <div data-i18n="ru">
+            <h3 class="gazette__h3">Уэйн: «Не смотрите на небо»</h3>
+            <p class="gazette__kicker">ЧАСТОТА&nbsp;СОПРОТИВЛЕНИЯ&nbsp;&mdash;&nbsp;РАСШИФРОВКА</p>
+            <p class="gazette__p2">В обращении, переданном по подпольным частотам, готэмский мститель, ставший командиром, призвал жителей укрываться под землёй и не выходить на открытые улицы после наступления темноты.</p>
+            <p class="gazette__pullquote">«Огни в облаках &mdash; не звёзды. Это носители. Закройте уши. Берегите разум. Держитесь за то, что любите, &mdash; это единственное, что Уравнение не может решить».</p>
+            <p class="gazette__p2">Сообщение заканчивается координатами, которые редакция согласилась не печатать.</p>
+          </div>
+        </div>
+
+        <!-- Dispatch column -->
+        <div class="gazette__col gazette__col--dispatch">
+          <div data-i18n="en">
+            <h4 class="gazette__h4">DISPATCHES</h4>
+            <p class="gazette__dispatch"><strong>ATLANTIS SILENT.</strong> No word from the deep in six weeks. Coastal tides run warm and wrong.</p>
+            <p class="gazette__dispatch gazette__dispatch--ruled"><strong>THEMYSCIRA BURNS.</strong> Smoke visible from Aegean shipping lanes. The bell was heard once, then never again.</p>
+            <p class="gazette__dispatch gazette__dispatch--ruled"><strong>CENTRAL CITY EVACUATED.</strong> A red blur was seen carrying survivors out two at a time &mdash; faster than grief.</p>
+            <p class="gazette__dispatch gazette__dispatch--ruled"><strong>AMUSEMENT MILE.</strong> Armed men in face paint hold the district. Their leader claims he and the Bat are &ldquo;finally on the same side.&rdquo;</p>
+          </div>
+          <div data-i18n="ru">
+            <h4 class="gazette__h4">СВОДКИ</h4>
+            <p class="gazette__dispatch"><strong>АТЛАНТИДА МОЛЧИТ.</strong> Из глубин нет вестей шесть недель. Прибрежные приливы тёплые и неправильные.</p>
+            <p class="gazette__dispatch gazette__dispatch--ruled"><strong>ТЕМИСКИРА ГОРИТ.</strong> Дым виден с эгейских судоходных путей. Колокол прозвучал один раз &mdash; и больше никогда.</p>
+            <p class="gazette__dispatch gazette__dispatch--ruled"><strong>СЕНТРАЛ-СИТИ ЭВАКУИРОВАН.</strong> Красное пятно выносило выживших по двое &mdash; быстрее, чем горе.</p>
+            <p class="gazette__dispatch gazette__dispatch--ruled"><strong>АЛЛЕЯ РАЗВЛЕЧЕНИЙ.</strong> Район удерживают вооружённые люди в гриме. Их главарь утверждает, что они с Бэтом &laquo;наконец-то на одной стороне&raquo;.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="gazette__endnote">
+        <p data-i18n="en">With this issue, the Gazette suspends publication. The presses go dark at midnight. Keep this paper. Remember that the world was real. &mdash; The Editors</p>
+        <p data-i18n="ru">Этим номером «Газетт» приостанавливает выпуск. В полночь станки замолчат. Сохраните эту газету. Помните: тот мир был настоящим. &mdash; Редакция</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CHRONICLE ══ -->
+  <section id="sec-chronicle" class="chronicle" data-screen-label="Chronicle timeline">
+    <div class="chronicle__glow chronicle__glow--a" aria-hidden="true"></div>
+    <div class="chronicle__glow chronicle__glow--b" aria-hidden="true"></div>
+    <div class="chronicle__inner">
+      <div class="chronicle__eyebrow" data-i18n="en">CHRONICLE</div>
+      <div class="chronicle__eyebrow" data-i18n="ru">ХРОНИКА</div>
+      <h2 class="chronicle__title" data-i18n="en">How the world ended</h2>
+      <h2 class="chronicle__title" data-i18n="ru">Как закончился мир</h2>
+
+      <div class="chronicle__grid">
+
+        <div class="chronicle__num chronicle__num--accent">01</div>
+        <div class="chronicle__rail"><span class="chronicle__dot chronicle__dot--accent"></span></div>
+        <div class="chronicle__body">
+          <div data-i18n="en"><h3 class="chronicle__heading">THE DEATH</h3><p class="chronicle__text">The Kryptonian falls stopping the monster called Doomsday. The world grieves a god it never deserved &mdash; and something in the dark takes note of the silence he leaves behind.</p></div>
+          <div data-i18n="ru"><h3 class="chronicle__heading">СМЕРТЬ</h3><p class="chronicle__text">Криптонец гибнет, остановив чудовище по имени Думсдей. Мир оплакивает бога, которого не заслуживал, &mdash; а нечто во тьме замечает тишину, которую он оставил.</p></div>
+        </div>
+
+        <div class="chronicle__num">02</div>
+        <div class="chronicle__rail"><span class="chronicle__dot"></span></div>
+        <div class="chronicle__body">
+          <div data-i18n="en"><h3 class="chronicle__heading">THE RETURN</h3><p class="chronicle__text">The League brings him back. For a while, hope has a heartbeat again: the invader Steppenwolf is cast into the void, and the Mother Boxes sleep.</p></div>
+          <div data-i18n="ru"><h3 class="chronicle__heading">ВОЗВРАЩЕНИЕ</h3><p class="chronicle__text">Лига возвращает его к жизни. На время у надежды снова появляется пульс: захватчик Степпенвулф низвергнут в пустоту, Материнские Кубы спят.</p></div>
+        </div>
+
+        <div class="chronicle__num">03</div>
+        <div class="chronicle__rail"><span class="chronicle__dot"></span></div>
+        <div class="chronicle__body">
+          <div data-i18n="en"><h3 class="chronicle__heading">THE LOSS</h3><p class="chronicle__text">A trap meant for the Bat takes Lois Lane instead. The strongest man in the world kneels in the ruins, and no one dares to tell him it wasn&rsquo;t his fault.</p></div>
+          <div data-i18n="ru"><h3 class="chronicle__heading">УТРАТА</h3><p class="chronicle__text">Ловушка, приготовленная для Бэта, забирает Лоис Лейн. Сильнейший человек мира стоит на коленях в руинах, и никто не смеет сказать ему, что он не виноват.</p></div>
+        </div>
+
+        <div class="chronicle__num chronicle__num--accent">04</div>
+        <div class="chronicle__rail"><span class="chronicle__dot chronicle__dot--accent"></span></div>
+        <div class="chronicle__body">
+          <div data-i18n="en"><h3 class="chronicle__heading">THE WHISPER</h3><p class="chronicle__text">In the silence of grief he finally hears it &mdash; the Anti-Life Equation, the mathematics of surrender. And its owner comes to collect: the Lord of Apokolips. Darkseid.</p></div>
+          <div data-i18n="ru"><h3 class="chronicle__heading">ШЁПОТ</h3><p class="chronicle__text">В тишине горя он наконец слышит его &mdash; Уравнение Анти-Жизни, математику капитуляции. И его владелец приходит за своим: Повелитель Апоколипса. Дарксайд.</p></div>
+        </div>
+
+        <div class="chronicle__num">05</div>
+        <div class="chronicle__rail"><span class="chronicle__dot"></span></div>
+        <div class="chronicle__body">
+          <div data-i18n="en"><h3 class="chronicle__heading">THE FALL</h3><p class="chronicle__text">Metropolis in a day. The Amazons hold for nine. Atlantis drowns in fire. The League scatters, and the survivors learn to whisper the new name of the sky.</p></div>
+          <div data-i18n="ru"><h3 class="chronicle__heading">ПАДЕНИЕ</h3><p class="chronicle__text">Метрополис &mdash; за день. Амазонки держатся девять. Атлантида тонет в огне. Лига рассеяна, а выжившие учатся шёпотом произносить новое имя неба.</p></div>
+        </div>
+
+        <div class="chronicle__num chronicle__num--now">NOW</div>
+        <div class="chronicle__rail chronicle__rail--last"><span class="chronicle__dot chronicle__dot--now"></span></div>
+        <div class="chronicle__body chronicle__body--last">
+          <div data-i18n="en"><h3 class="chronicle__heading">THE RESISTANCE</h3><p class="chronicle__text">What&rsquo;s left of the League moves at night beneath the ruins. One plan remains &mdash; and it runs on lightning. <a class="chronicle__link" data-scroll-to="sec-flash" href="#sec-flash">Read the last option &rarr;</a></p></div>
+          <div data-i18n="ru"><h3 class="chronicle__heading">СОПРОТИВЛЕНИЕ</h3><p class="chronicle__text">Остатки Лиги передвигаются ночью, под руинами. Остался один план &mdash; и он бежит на молниях. <a class="chronicle__link" data-scroll-to="sec-flash" href="#sec-flash">Последний вариант &rarr;</a></p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ DOSSIERS ══ -->
+  <section id="sec-dossiers" class="dossiers" data-screen-label="Hero dossiers">
+    <div class="dossiers__inner">
+      <div class="dossiers__eyebrow" data-i18n="en">RESISTANCE&nbsp;FILES</div>
+      <div class="dossiers__eyebrow" data-i18n="ru">ФАЙЛЫ&nbsp;СОПРОТИВЛЕНИЯ</div>
+      <h2 class="dossiers__title" data-i18n="en">Dossiers</h2>
+      <h2 class="dossiers__title" data-i18n="ru">Досье</h2>
+      <p class="dossiers__hint" data-i18n="en">Click a file to open field notes. Memorize. Do not copy.</p>
+      <p class="dossiers__hint" data-i18n="ru">Нажмите на файл, чтобы открыть полевые заметки. Запомните. Не копируйте.</p>
+
+      <div class="dossiers__grid">
+
+        <div class="dossier-card dossier-card--red" id="dos-sup" data-dossier="sup">
+          <div class="dossier-card__top">
+            <div class="dossier-card__id-block">
+              <span class="dossier-card__name">KAL-EL</span>
+              <span class="dossier-card__subject">SUBJECT&nbsp;001&nbsp;&middot;&nbsp;KRYPTONIAN</span>
+            </div>
+            <span class="dossier-card__tag dossier-card__tag--red" data-i18n="en">COMPROMISED</span>
+            <span class="dossier-card__tag dossier-card__tag--red" data-i18n="ru">АНТИ-ЖИЗНЬ</span>
+          </div>
+          <p class="dossier-card__desc" data-i18n="en">Answers only to the Omega now. Do not engage. Do not run in the open. Do not look him in the eye.</p>
+          <p class="dossier-card__desc" data-i18n="ru">Теперь подчиняется только Омеге. Не вступать в контакт. Не бежать по открытой местности. Не смотреть ему в глаза.</p>
+          <div class="dossier-card__note">
+            <p data-i18n="en">FIELD NOTE: Heat signature precedes him by nine seconds. That is the entire warning you will get. He still wears the red and the blue &mdash; that is the cruelest part.<br>LAST SEEN: everywhere the sky burns.</p>
+            <p data-i18n="ru">ПОЛЕВАЯ ЗАМЕТКА: тепловая сигнатура опережает его на девять секунд. Это всё предупреждение, что у вас будет. Он всё ещё носит красное и синее &mdash; это и есть самое страшное.<br>ПОСЛЕДНИЙ РАЗ ВИДЕЛИ: всюду, где горит небо.</p>
+          </div>
+        </div>
+
+        <div class="dossier-card dossier-card--gray" id="dos-bat" data-dossier="bat">
+          <div class="dossier-card__top">
+            <div class="dossier-card__id-block">
+              <span class="dossier-card__name">THE BAT</span>
+              <span class="dossier-card__subject">SUBJECT&nbsp;002&nbsp;&middot;&nbsp;GOTHAM</span>
+            </div>
+            <span class="dossier-card__tag dossier-card__tag--neutral" data-i18n="en">COMMAND</span>
+            <span class="dossier-card__tag dossier-card__tag--neutral" data-i18n="ru">КОМАНДИР</span>
+          </div>
+          <p class="dossier-card__desc" data-i18n="en">Runs what&rsquo;s left from beneath the ruins. Carries the guilt like a second suit of armor.</p>
+          <p class="dossier-card__desc" data-i18n="ru">Командует остатками из-под руин. Носит вину как вторую броню.</p>
+          <div class="dossier-card__note">
+            <p data-i18n="en">FIELD NOTE: he does not sleep. He says the plan is all that&rsquo;s left of him. We believe both.<br>BASE: undisclosed, beneath the ruins of the manor.</p>
+            <p data-i18n="ru">ПОЛЕВАЯ ЗАМЕТКА: он не спит. Говорит, что от него остался только план. Мы верим и в то, и в другое.<br>БАЗА: не разглашается, под руинами поместья.</p>
+          </div>
+        </div>
+
+        <div class="dossier-card dossier-card--gold" id="dos-fla" data-dossier="fla">
+          <div class="dossier-card__top">
+            <div class="dossier-card__id-block">
+              <span class="dossier-card__name">THE FLASH</span>
+              <span class="dossier-card__subject">SUBJECT&nbsp;003&nbsp;&middot;&nbsp;B.&nbsp;ALLEN</span>
+            </div>
+            <span class="dossier-card__tag dossier-card__tag--gold" data-i18n="en">CRITICAL&nbsp;ASSET</span>
+            <span class="dossier-card__tag dossier-card__tag--gold" data-i18n="ru">КЛЮЧЕВОЙ&nbsp;АКТИВ</span>
+          </div>
+          <p class="dossier-card__desc" data-i18n="en">The only one who can outrun causality. The plan lives or dies with him.</p>
+          <p class="dossier-card__desc" data-i18n="ru">Единственный, кто способен обогнать причинность. План живёт и умирает вместе с ним.</p>
+          <div class="dossier-card__note">
+            <p data-i18n="en">FIELD NOTE: testing temporal regression past every safe threshold. Says he only needs to be one second faster than the end of the world.</p>
+            <p data-i18n="ru">ПОЛЕВАЯ ЗАМЕТКА: испытывает темпоральную регрессию за всеми безопасными порогами. Говорит, что ему нужно быть всего на секунду быстрее конца света.</p>
+          </div>
+        </div>
+
+        <div class="dossier-card dossier-card--dark" data-dossier="cyb">
+          <div class="dossier-card__top">
+            <div class="dossier-card__id-block">
+              <span class="dossier-card__name">CYBORG</span>
+              <span class="dossier-card__subject">SUBJECT&nbsp;004&nbsp;&middot;&nbsp;V.&nbsp;STONE</span>
+            </div>
+            <span class="dossier-card__tag dossier-card__tag--muted" data-i18n="en">SIGNAL&nbsp;LOST</span>
+            <span class="dossier-card__tag dossier-card__tag--muted" data-i18n="ru">СИГНАЛ&nbsp;ПОТЕРЯН</span>
+          </div>
+          <p class="dossier-card__desc" data-i18n="en">Last ping from the Watchtower wreckage, forty-one days ago.</p>
+          <p class="dossier-card__desc" data-i18n="ru">Последний сигнал — с обломков Сторожевой башни, сорок один день назад.</p>
+          <div class="dossier-card__note">
+            <p data-i18n="en">FIELD NOTE: the last signal was a chess move. Knight to f3. B says that means he&rsquo;s alive.</p>
+            <p data-i18n="ru">ПОЛЕВАЯ ЗАМЕТКА: последний сигнал был шахматным ходом. Конь на f3. Б. говорит, это значит, что он жив.</p>
+          </div>
+        </div>
+
+        <div class="dossier-card dossier-card--gray" id="dos-mer" data-dossier="mer">
+          <div class="dossier-card__top">
+            <div class="dossier-card__id-block">
+              <span class="dossier-card__name">MERA</span>
+              <span class="dossier-card__subject">SUBJECT&nbsp;005&nbsp;&middot;&nbsp;XEBEL</span>
+            </div>
+            <span class="dossier-card__tag dossier-card__tag--neutral" data-i18n="en">ACTIVE</span>
+            <span class="dossier-card__tag dossier-card__tag--neutral" data-i18n="ru">В&nbsp;СТРОЮ</span>
+          </div>
+          <p class="dossier-card__desc" data-i18n="en">Queen of a drowned kingdom. Fights like she has nothing left to lose &mdash; because she doesn&rsquo;t.</p>
+          <p class="dossier-card__desc" data-i18n="ru">Королева утонувшего королевства. Сражается так, будто ей нечего терять, &mdash; потому что это правда.</p>
+          <div class="dossier-card__note">
+            <p data-i18n="en">FIELD NOTE: refuses evacuation orders. Holds the flooded metro line alone. Do not offer her sympathy; offer her ammunition.</p>
+            <p data-i18n="ru">ПОЛЕВАЯ ЗАМЕТКА: отказывается эвакуироваться. В одиночку держит затопленную линию метро. Не предлагайте ей сочувствие — предложите боеприпасы.</p>
+          </div>
+        </div>
+
+        <div class="dossier-card dossier-card--gray" data-dossier="des">
+          <div class="dossier-card__top">
+            <div class="dossier-card__id-block">
+              <span class="dossier-card__name">DEATHSTROKE</span>
+              <span class="dossier-card__subject">SUBJECT&nbsp;006&nbsp;&middot;&nbsp;S.&nbsp;WILSON</span>
+            </div>
+            <span class="dossier-card__tag dossier-card__tag--neutral" data-i18n="en">ALLIED&nbsp;*</span>
+            <span class="dossier-card__tag dossier-card__tag--neutral" data-i18n="ru">СОЮЗНИК&nbsp;*</span>
+          </div>
+          <p class="dossier-card__desc" data-i18n="en">A sworn enemy holding our perimeter. War makes strange arithmetic.</p>
+          <p class="dossier-card__desc" data-i18n="ru">Заклятый враг, держащий наш периметр. У войны странная арифметика.</p>
+          <div class="dossier-card__note">
+            <p data-i18n="en">FIELD NOTE: shaved to a mohawk, one eye left, Kryptonite in every magazine. The * is load-bearing &mdash; payment deferred until there is a world left to pay him in.</p>
+            <p data-i18n="ru">ПОЛЕВАЯ ЗАМЕТКА: выбрит в ирокез, один глаз, криптонит в каждом магазине. * не случайна &mdash; оплата отложена до тех пор, пока останется мир, в котором можно расплатиться.</p>
+          </div>
+        </div>
+
+        <div class="dossier-card dossier-card--red" data-dossier="jok">
+          <div class="dossier-card__top">
+            <div class="dossier-card__id-block">
+              <span class="dossier-card__name">THE CLOWN</span>
+              <span class="dossier-card__subject">SUBJECT&nbsp;007&nbsp;&middot;&nbsp;UNKNOWN</span>
+            </div>
+            <span class="dossier-card__tag dossier-card__tag--red" data-i18n="en">VOLATILE</span>
+            <span class="dossier-card__tag dossier-card__tag--red" data-i18n="ru">НЕСТАБИЛЕН</span>
+          </div>
+          <p class="dossier-card__desc" data-i18n="en">Claims to know the exact moment everything went wrong. Won&rsquo;t say. Keeps laughing.</p>
+          <p class="dossier-card__desc" data-i18n="ru">Утверждает, что знает точный момент, когда всё пошло не так. Молчит. Смеётся.</p>
+          <div class="dossier-card__note">
+            <p data-i18n="en">FIELD NOTE: keep him away from the Bat. Or don&rsquo;t &mdash; we need them talking. There is a truce. No one has said the word aloud.</p>
+            <p data-i18n="ru">ПОЛЕВАЯ ЗАМЕТКА: держите его подальше от Бэта. Или нет &mdash; нам нужно, чтобы они говорили. Перемирие есть. Вслух это слово не произнёс никто.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ INTERCEPTS ══ -->
+  <section id="sec-intercepts" class="intercepts" data-screen-label="Classified intercepts">
+    <div class="intercepts__scanline" aria-hidden="true"></div>
+    <div class="intercepts__inner">
+      <div class="intercepts__eyebrow" data-i18n="en">CLASSIFIED&nbsp;&mdash;&nbsp;EYES&nbsp;ONLY</div>
+      <div class="intercepts__eyebrow" data-i18n="ru">СЕКРЕТНО&nbsp;&mdash;&nbsp;ЛИЧНО&nbsp;В&nbsp;РУКИ</div>
+      <h2 class="intercepts__title" data-i18n="en">Intercepts</h2>
+      <h2 class="intercepts__title" data-i18n="ru">Перехваты</h2>
+      <p class="intercepts__hint" data-i18n="en">Apokoliptian traffic and internal memos, decrypted at cost. Some of it we wish we hadn&rsquo;t read.</p>
+      <p class="intercepts__hint" data-i18n="ru">Трафик Апоколипса и внутренние записки, расшифрованные дорогой ценой. Кое-что из этого мы предпочли бы не читать.</p>
+
+      <div class="intercepts__list">
+
+        <div class="intercept" data-file="f1">
+          <div class="intercept__head">
+            <span class="intercept__file-id intercept__file-id--red">FILE&nbsp;&Omega;-01&nbsp;//&nbsp;APOKOLIPS&nbsp;RELAY</span>
+            <button class="intercept__decrypt-btn">
+              <span data-i18n="en">DECRYPT</span><span data-i18n="ru">ДЕШИФРОВАТЬ</span>
+            </button>
+            <span class="intercept__status">DECRYPTED&nbsp;&#10003;</span>
+          </div>
+          <div class="intercept__body">
+            <p class="intercept__redacted">HE HAS FOUND IT. <span class="intercept__censor">████████████████████</span> PREPARE <span class="intercept__censor">██████████</span>. THE GREAT ONE COMES <span class="intercept__censor">████████████</span>.</p>
+            <p class="intercept__plain" data-i18n="en">HE HAS FOUND IT. <span class="intercept__hl">THE EQUATION LIVES IN THE GRIEVING ONE.</span> PREPARE <span class="intercept__hl">THE ARMADA</span>. THE GREAT ONE COMES <span class="intercept__hl">FOR HIS PRIZE</span>.<br><span class="intercept__meta">SIGNAL ORIGIN: OMEGA. REPEATS EVERY 6 HOURS. IT IS NOT ADDRESSED TO US.</span></p>
+            <p class="intercept__plain" data-i18n="ru">ОН НАШЁЛ ЕГО. <span class="intercept__hl">УРАВНЕНИЕ ЖИВЁТ В СКОРБЯЩЕМ.</span> ГОТОВЬТЕ <span class="intercept__hl">АРМАДУ</span>. ВЕЛИКИЙ ИДЁТ <span class="intercept__hl">ЗА СВОЕЙ ДОБЫЧЕЙ</span>.<br><span class="intercept__meta">ИСТОЧНИК СИГНАЛА: ОМЕГА. ПОВТОРЯЕТСЯ КАЖДЫЕ 6 ЧАСОВ. АДРЕСОВАН НЕ НАМ.</span></p>
+          </div>
+        </div>
+
+        <div class="intercept" data-file="f2">
+          <div class="intercept__head">
+            <span class="intercept__file-id intercept__file-id--neutral">FILE&nbsp;R-17&nbsp;//&nbsp;RESISTANCE&nbsp;INTERNAL</span>
+            <button class="intercept__decrypt-btn">
+              <span data-i18n="en">DECRYPT</span><span data-i18n="ru">ДЕШИФРОВАТЬ</span>
+            </button>
+            <span class="intercept__status">DECRYPTED&nbsp;&#10003;</span>
+          </div>
+          <div class="intercept__body">
+            <p class="intercept__redacted">Barry &mdash; if this reaches you: <span class="intercept__censor">██████████████████</span>. You only need <span class="intercept__censor">████████████████████████</span>. &mdash; B.</p>
+            <p class="intercept__plain" data-i18n="en">Barry &mdash; if this reaches you: <span class="intercept__hl intercept__hl--gold">the machine survived. Victor&rsquo;s math still holds.</span> You only need <span class="intercept__hl intercept__hl--gold">to go back one second more. One second. Make your own rules this time.</span> &mdash; B.</p>
+            <p class="intercept__plain" data-i18n="ru">Барри &mdash; если это дойдёт до тебя: <span class="intercept__hl intercept__hl--gold">машина уцелела. Математика Виктора всё ещё верна.</span> Тебе нужно лишь <span class="intercept__hl intercept__hl--gold">вернуться ещё на одну секунду назад. Одну секунду. В этот раз устанавливай свои правила.</span> &mdash; Б.</p>
+          </div>
+        </div>
+
+        <div class="intercept" data-file="f3">
+          <div class="intercept__head">
+            <span class="intercept__file-id intercept__file-id--red">FILE&nbsp;&Omega;-09&nbsp;//&nbsp;CARRIER&nbsp;BROADCAST&nbsp;&mdash;&nbsp;DO&nbsp;NOT&nbsp;LISTEN&nbsp;LONG</span>
+            <button class="intercept__decrypt-btn">
+              <span data-i18n="en">DECRYPT</span><span data-i18n="ru">ДЕШИФРОВАТЬ</span>
+            </button>
+            <span class="intercept__status intercept__status--red">DECRYPTED&nbsp;&mdash;&nbsp;SEAL&nbsp;THIS&nbsp;FILE</span>
+          </div>
+          <div class="intercept__body">
+            <p class="intercept__redacted">ANTI-LIFE JUSTIFIES <span class="intercept__censor">████████</span>. ALL WILL BE <span class="intercept__censor">██████</span>. ALL IS ONE IN <span class="intercept__censor">████████████</span>.</p>
+            <p class="intercept__plain">ANTI-LIFE JUSTIFIES <span class="intercept__hl">EVERYTHING</span>. ALL WILL BE <span class="intercept__hl">STILL</span>. ALL IS ONE IN <span class="intercept__hl intercept__hl--spaced">DARKSEID</span>.<br><span class="intercept__cursor">&#9608;</span></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FLASH / LAST OPTION ══ -->
+  <section id="sec-flash" class="flash" data-screen-label="The last option — Flash">
+    <div class="flash__speedlines" aria-hidden="true"></div>
+    <div class="hero__letterbox hero__letterbox--top" aria-hidden="true"></div>
+    <div class="hero__letterbox hero__letterbox--bottom" aria-hidden="true"></div>
+    <div class="flash__content">
+      <div class="flash__eyebrow" data-i18n="en">THE&nbsp;LAST&nbsp;OPTION&nbsp;&mdash;&nbsp;TEMPORAL&nbsp;REGRESSION</div>
+      <div class="flash__eyebrow" data-i18n="ru">ПОСЛЕДНИЙ&nbsp;ВАРИАНТ&nbsp;&mdash;&nbsp;ТЕМПОРАЛЬНАЯ&nbsp;РЕГРЕССИЯ</div>
+      <h2 class="flash__title" data-i18n="en">Run, Barry.</h2>
+      <h2 class="flash__title" data-i18n="ru">Беги, Барри.</h2>
+      <p class="flash__desc" data-i18n="en">Break the rule. Outrun the second. Arrive before the world ends this time &mdash; before her, before the whisper, before the sky learned his name.</p>
+      <p class="flash__desc" data-i18n="ru">Наруши правило. Обгони секунду. В этот раз успей до конца света &mdash; до неё, до шёпота, до того, как небо выучило его имя.</p>
+      <div class="flash__meta">&Delta;t&nbsp;=&nbsp;&minus;1.000&nbsp;s&nbsp;&nbsp;&middot;&nbsp;&nbsp;PROBABILITY&nbsp;OF&nbsp;RETURN:&nbsp;UNKNOWN</div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" data-screen-label="Footer">
+    <div class="footer__inner">
+      <div class="footer__mark">
+        <span class="footer__mark-glyph">&Omega;</span>
+        <div class="footer__mark-slash"></div>
+      </div>
+      <p class="footer__text" data-i18n="en">This record was assembled from recovered fragments by those still awake.<br>If you found it, you are not alone.</p>
+      <p class="footer__text" data-i18n="ru">Эта запись собрана из уцелевших фрагментов теми, кто ещё не спит.<br>Если вы нашли её — вы не одни.</p>
+
+      <button class="footer__join-btn">
+        <span data-i18n="en">JOIN&nbsp;THE&nbsp;WATCH</span>
+        <span data-i18n="ru">ВСТУПИТЬ&nbsp;В&nbsp;ДОЗОР</span>
+      </button>
+      <div class="footer__joined-msg">
+        <span data-i18n="en">SIGNAL&nbsp;RECEIVED.&nbsp;STAY&nbsp;DARK.&nbsp;WE&nbsp;WILL&nbsp;FIND&nbsp;YOU.</span>
+        <span data-i18n="ru">СИГНАЛ&nbsp;ПРИНЯТ.&nbsp;НЕ&nbsp;ВЫХОДИТЕ&nbsp;НА&nbsp;СВЕТ.&nbsp;МЫ&nbsp;НАЙДЁМ&nbsp;ВАС.</span>
+      </div>
+
+      <p class="footer__disclaimer">A WORK OF FAN FICTION &middot; NOT AFFILIATED WITH ANY STUDIO OR PUBLISHER</p>
+    </div>
+  </footer>
+
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
